@@ -160,3 +160,30 @@ Cloudinary stores and serves uploaded project images. MongoDB stores the applica
 Public profiles use the route `/profile/:userId`.
 
 ## Documentation
+
+- [Quick Start](QUICKSTART.md) — Local setup instructions.
+- [Development Guide](DEVELOPMENT_GUIDE.md) — Development workflow and project guidance.
+- [Production Setup](PRODUCTION_SETUP.md) — Deployment guidance for Render and Netlify.
+
+## Security
+
+The backend includes password hashing with bcrypt, JWT-based authentication, HTTP-only cookies, protected API routes, CORS configuration, and input validation.
+
+Do not expose your JWT secret, database credentials, or Cloudinary API secret in frontend code or committed files.
+
+## Roadmap
+
+Potential improvements for future versions include:
+
+- Project editing and richer project management
+- Likes and comments
+- Following artists
+- Email notifications
+- More advanced search and filters
+- Customizable portfolio themes
+- Artist analytics
+- Portfolio export to PDF
+
+## License
+
+This project is released under the MIT License.
